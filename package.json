@@ -1,5 +1,5 @@
 {
-  "name": "grove",
+  "name": "@jcblw/grove",
   "version": "0.1.0",
   "type": "module",
   "description": "A CLI tool for managing Claude Code sessions with git worktrees",

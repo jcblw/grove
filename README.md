@@ -11,7 +11,7 @@ A CLI tool for managing Claude Code sessions with git worktrees, built with Type
 ## Installation
 
 ```bash
-npm install -g grove
+npm install -g @jcblw/grove
 ```
 
 Or for development:
