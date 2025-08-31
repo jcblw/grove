@@ -103,7 +103,7 @@ export async function cleanupWorktree(worktreePath: string): Promise<void> {
 }
 
 async function runSetupScript(script: string, worktreePath: string): Promise<void> {
-  return new Promise((resolve, reject) => {
+  return new Promise((resolve) => {
     const child = spawn(script, [], {
       cwd: worktreePath,
       shell: true,
